@@ -2,7 +2,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 
 # Types
 
-* [x] Primitive types given by any identifier: `any`, `void`, `number`, `string`, `boolean`, `bigint`, `symbol`
+* [x] Primitive types given by any identifier: `any`, `unknown`, `object`, `void`, `never`, `number`, `string`, `boolean`, `bigint`, `symbol`, `Function`
 * [ ] Literal types: numbers, strings, booleans
 * [ ] `null` and `undefined` types
 * [x] Function types: `(arg ~ argType, arg ~ argType) -> returnType` (or ditto with `=>`)
