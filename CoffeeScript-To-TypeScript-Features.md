@@ -1,4 +1,4 @@
-This is a running list of supported and not-yet-supported features on my [`typescript` branch](https://github.com/edemaine/coffeescript/tree/typescript).
+This is a running list of supported and not-yet-supported features on my [`typescript` branch](https://github.com/edemaine/coffeescript/tree/typescript).  See [this wiki page](https://github.com/jashkenas/coffeescript/wiki/TypeScript-Output) for a more complete list of TypeScript features.
 
 # Types
 
@@ -11,6 +11,7 @@ This is a running list of supported and not-yet-supported features on my [`types
   key: valueType
   key?: valueType
   ```
+* [ ] Union types: `type1 | type2`
 
 # Type Annotation
 
