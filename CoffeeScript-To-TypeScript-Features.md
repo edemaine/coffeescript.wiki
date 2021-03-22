@@ -21,6 +21,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 * [x] Assigning to variable as it's typed: `var ~ varType = value`
 * [x] Function typing `(arg ~ argType, arg ~ argType) ~ returnType -> ...`
 * [ ] Generic functions? `f<t> = (a: t[]) : t -> a[0]`
+* [ ] Function overloads?
 
 # Type Definitions
 
