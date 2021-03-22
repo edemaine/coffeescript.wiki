@@ -1,1 +1,1 @@
-* [CoffeeScript -> TypeScript features](https://github.com/edemaine/coffeescript/wiki/CoffeeScript----TypeScript)
+* [CoffeeScript To TypeScript Features](https://github.com/edemaine/coffeescript/wiki/CoffeeScript-To-TypeScript-Features)
