@@ -4,7 +4,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 
 * [x] Primitive types given by any identifier: `any`, `unknown`, `object`, `void`, `never`, `number`, `string`, `boolean`, `bigint`, `symbol`, `Function`
 * [ ] Literal types: numbers, strings, booleans
-* [ ] `null` and `undefined` types
+* [x] `null` and `undefined` types
 * [x] Function types: `(arg ~ argType, arg ~ argType) -> returnType` (or ditto with `=>`)
 * [x] Array types: `baseType[]`
 * [x] Object types, including optional properties: `{key: valueType, key?: valueType}` or omitting braces as usual in CoffeeScript:
