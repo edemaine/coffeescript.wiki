@@ -12,8 +12,8 @@ This is a running list of supported and not-yet-supported features on my [`types
   key: valueType
   key?: valueType
   ```
-* [ ] Union types: `type1 | type2`
-* [ ] Intersection types: `type1 & type2`
+* [x] Union types: `type1 | type2`
+* [x] Intersection types: `type1 & type2`
 
 # Type Annotation
 
