@@ -62,4 +62,4 @@ This is a running list of supported and not-yet-supported features on my [`types
 
 * [ ] `enum`
 * [x] `#@tsc-ignore`
-* [x] `#/ <directive />
+* [x] `#/ <directive />`
