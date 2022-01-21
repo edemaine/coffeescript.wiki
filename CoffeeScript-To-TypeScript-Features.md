@@ -4,7 +4,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 
 * [x] Primitive types given by any identifier: `any`, `unknown`, `object`, `void`, `never`, `number`, `string`, `boolean`, `bigint`, `symbol`, `Function`
 * [ ] Literal types: numbers, strings, booleans
-* [x] `null` and `undefined` types
+* [x] `null`, `undefined`, and `void` types
 * [x] Function types: `(arg1 ~ ArgType, arg2 ~ ArgType) -> returnType` (or ditto with `=>`)
   * [x] Optional parameters: `(arg? ~ ArgType) ~ ReturnType -> ...`
 * [ ] Constructor type: `new ...`
