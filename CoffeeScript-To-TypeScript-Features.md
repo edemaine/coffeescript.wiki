@@ -31,7 +31,15 @@ This is a running list of supported and not-yet-supported features on my [`types
 
 * [x] `~` or `:=` assigning type to a variable: `variable ~ Type`
 * [x] Assigning to variable as it's typed: `variable ~ Type = value`
-  * [x] After-indented-type next-line assignment: `variable ~ [INDENT] Type [OUTDENT] = value`
+  * [x] After-indented-type next-line assignment:
+    ```coffee
+    variable ~
+      key: string
+      value?: number
+    =
+      key: 'hello'
+      value: 7
+    ```
 * [x] Function typing `(arg1 ~ ArgType, arg2 ~ ArgType) ~ ReturnType -> ...`
   * [x] Optional parameters: `(arg? ~ ArgType) ~ ReturnType -> ...`
 * [ ] Generic functions: `f = <T>(a ~ T[]) ~ T -> a[0]`
