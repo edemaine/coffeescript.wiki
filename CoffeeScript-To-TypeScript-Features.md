@@ -31,7 +31,8 @@ This is a running list of supported and not-yet-supported features on my [`types
 * [x] `~` or `:=` assigning type to a variable: `variable ~ Type`
 * [x] Assigning to variable as it's typed: `variable ~ Type = value`
   * [x] After-indented-type next-line assignment: `variable ~ [INDENT] Type [OUTDENT] = value`
-* [x] Function typing `(arg ~ argType, arg ~ argType) ~ returnType -> ...`
+* [x] Function typing `(arg1 ~ ArgType, arg2 ~ ArgType) ~ ReturnType -> ...`
+  * [ ] Optional parameters: `(arg? ~ ArgType) ~ ReturnType -> ...`
 * [ ] Generic functions: `f = <T>(a ~ T[]) ~ T -> a[0]`
 * [ ] Function overloads?
 * [ ] `class ... implements ...`
@@ -55,6 +56,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 
 # Type Casting
 
+* [ ] Nonnull assertion: `!`
 * [ ] `as`
 * [ ] `as const`
 
