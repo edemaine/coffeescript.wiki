@@ -23,7 +23,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 * [ ] `typeof` operator
 * [ ] Template types, e.g. `ReturnType<T>`, `Partial<T>`, `Required<T>`, `Readonly<T>`, `Record<K,T>`, `Pick<T,K>`, `Omit<T,K>`, `Iterable<T>`, ...
 * [ ] Conditional types: `if { legs: 4 } then Animal else never`
-* [ ] Template string types: `"#index.#{"en" | "fr"}.html"`
+* [ ] Template string types: `"index.#{"en" | "fr"}.html"`
 * [ ] `extends` assertion: `T extends S`
 
 # Type Annotation
