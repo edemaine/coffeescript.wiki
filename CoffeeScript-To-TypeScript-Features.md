@@ -6,27 +6,49 @@ This is a running list of supported and not-yet-supported features on my [`types
 * [ ] Literal types: numbers, strings, booleans
 * [x] `null` and `undefined` types
 * [x] Function types: `(arg ~ argType, arg ~ argType) -> returnType` (or ditto with `=>`)
+* [ ] Constructor type: `new ...`
 * [x] Array types: `baseType[]`
+* [ ] Tuple types: `[name ~ string, age ~ number]`
 * [x] Object types, including optional properties: `{key: valueType, key?: valueType}` or omitting braces as usual in CoffeeScript:
   ```coffee
   key: valueType
   key?: valueType
   ```
+  * [ ] `[keyExpr]: value`
 * [x] Union types: `type1 | type2`
 * [x] Intersection types: `type1 & type2`
+* [ ] `keyof` operator
+* [ ] Type indexing: `T["key"]`
+* [ ] Mapped types: `{[Key in keyof Type]: ...}`
+* [ ] `typeof` operator
+* [ ] Template types, e.g. `ReturnType<T>`, `Partial<T>`, `Required<T>`, `Readonly<T>`, `Record<K,T>`, `Pick<T,K>`, `Omit<T,K>`, `Iterable<T>`, ...
+* [ ] Conditional types: `if { legs: 4 } then Animal else never`
+* [ ] Template string types: `"#index.#{"en" | "fr"}.html"`
 
 # Type Annotation
 
-* [x] `~` or `:=` assigning type to a variable: `variable ~ varType`
-* [x] Assigning to variable as it's typed: `variable ~ varType = value`
+* [x] `~` or `:=` assigning type to a variable: `variable ~ Type`
+* [x] Assigning to variable as it's typed: `variable ~ Type = value`
+  * [x] After-indented-type next-line assignment: `variable ~ [INDENT] Type [OUTDENT] = value`
 * [x] Function typing `(arg ~ argType, arg ~ argType) ~ returnType -> ...`
-* [ ] Generic functions? `f<t> = (a: t[]) : t -> a[0]`
+* [ ] Generic functions: `f = <T>(a ~ T[]) ~ T -> a[0]`
 * [ ] Function overloads?
+* [ ] `class ... implements ...`
+* [ ] Generic classes: `class Box<T>`
+* [ ] Type guards: `(obj) ~ obj is Response ->` (conflict with CoffeeScript `is`?)
+* [ ] Type assertions: `(obj) ~ asserts obj is Response`
 
 # Type Definitions
 
 * [ ] `type`
+  * [ ] Leading `|` in multiline unions
+  * [ ] Template types: `type Foo<T>`
 * [ ] `interface`
+  * [ ] Template interfaces: `interface Foo<T>`
+* [ ] `import type`
+* [ ] `declare`
+* [ ] `module`
+* [ ] `namespace`
 
 # Type Casting
 
@@ -36,3 +58,4 @@ This is a running list of supported and not-yet-supported features on my [`types
 # Nontype features
 
 * [ ] `enum`
+* [x] `#@tsc-ignore`
