@@ -6,6 +6,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 * [ ] Literal types: numbers, strings, booleans
 * [x] `null` and `undefined` types
 * [x] Function types: `(arg1 ~ ArgType, arg2 ~ ArgType) -> returnType` (or ditto with `=>`)
+  * [x] Optional parameters: `(arg? ~ ArgType) ~ ReturnType -> ...`
 * [ ] Constructor type: `new ...`
 * [x] Array types: `baseType[]`
 * [ ] Tuple types: `[name ~ string, age ~ number]`
@@ -32,7 +33,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 * [x] Assigning to variable as it's typed: `variable ~ Type = value`
   * [x] After-indented-type next-line assignment: `variable ~ [INDENT] Type [OUTDENT] = value`
 * [x] Function typing `(arg1 ~ ArgType, arg2 ~ ArgType) ~ ReturnType -> ...`
-  * [ ] Optional parameters: `(arg? ~ ArgType) ~ ReturnType -> ...`
+  * [x] Optional parameters: `(arg? ~ ArgType) ~ ReturnType -> ...`
 * [ ] Generic functions: `f = <T>(a ~ T[]) ~ T -> a[0]`
 * [ ] Function overloads?
 * [ ] `class ... implements ...`
