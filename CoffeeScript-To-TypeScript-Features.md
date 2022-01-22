@@ -1,4 +1,4 @@
-This is a running list of supported and not-yet-supported features on my [`typescript` branch](https://github.com/edemaine/coffeescript/tree/typescript).  See [this wiki page](https://github.com/jashkenas/coffeescript/wiki/TypeScript-Output) for a more complete list of TypeScript features.
+This is a running list of supported and not-yet-supported features on my [`typescript` branch](https://github.com/edemaine/coffeescript/tree/typescript).  See [this wiki page](https://github.com/jashkenas/coffeescript/wiki/TypeScript-Output) for another list of TypeScript features.
 
 # Types
 
@@ -7,7 +7,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 * [x] `null`, `undefined`, and `void` types
 * [x] Function types: `(arg1 ~ ArgType, arg2 ~ ArgType) -> returnType` (or ditto with `=>`)
   * [x] Optional parameters: `(arg? ~ ArgType) ~ ReturnType -> ...`
-* [ ] Constructor type: `new ...`
+* [x] Constructor type: `new ...`
 * [x] Array types: `baseType[]`
 * [ ] Tuple types: `[name ~ string, age ~ number]`
 * [x] Object types, including optional properties: `{key: string, value?: number}` or omitting braces as usual in CoffeeScript:
@@ -21,7 +21,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 * [x] `keyof`, `unique`, `readonly` operators
 * [ ] Type indexing: `T["key"]`
 * [ ] Mapped types: `{[Key in keyof Type]: ...}`
-* [ ] `typeof` operator
+* [x] `typeof` operator
 * [ ] Template types, e.g. `ReturnType<T>`, `Partial<T>`, `Required<T>`, `Readonly<T>`, `Record<K,T>`, `Pick<T,K>`, `Omit<T,K>`, `Iterable<T>`, ...
 * [ ] Conditional types: `if { legs: 4 } then Animal else never`
 * [ ] Template string types: `"index.#{"en" | "fr"}.html"`
