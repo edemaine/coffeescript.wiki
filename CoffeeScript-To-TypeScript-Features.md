@@ -3,7 +3,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 # Types
 
 * [x] Primitive types given by any identifier: `any`, `unknown`, `object`, `void`, `never`, `number`, `string`, `boolean`, `bigint`, `symbol`, `Function`
-* [ ] Literal types: numbers, strings, booleans
+* [x] Literal types: numbers, strings, booleans, and within `typeof`, `Infinity`, `NaN`
 * [x] `null`, `undefined`, and `void` types
 * [x] Function types: `(arg1 ~ ArgType, arg2 ~ ArgType) -> returnType` (or ditto with `=>`)
   * [x] Optional parameters: `(arg? ~ ArgType) ~ ReturnType -> ...`
@@ -26,6 +26,7 @@ This is a running list of supported and not-yet-supported features on my [`types
 * [ ] Conditional types: `if { legs: 4 } then Animal else never`
 * [ ] Template string types: `"index.#{"en" | "fr"}.html"`
 * [ ] `extends` assertion: `T extends S`
+* [x] TypeScript passthrough: `` `passthrough code` ``
 
 # Type Annotation
 
