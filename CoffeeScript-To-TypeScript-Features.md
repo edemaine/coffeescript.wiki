@@ -18,7 +18,7 @@ This is a running list of supported and not-yet-supported features on my [`types
   * [ ] `[keyExpr]: value`
 * [x] Union types: `type1 | type2`
 * [x] Intersection types: `type1 & type2`
-* [ ] `keyof` operator
+* [ ] `keyof`, `unique`, `readonly` operators
 * [ ] Type indexing: `T["key"]`
 * [ ] Mapped types: `{[Key in keyof Type]: ...}`
 * [ ] `typeof` operator
