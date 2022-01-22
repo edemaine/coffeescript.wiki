@@ -19,7 +19,8 @@ This is a running list of supported and not-yet-supported features on my [`types
 * [x] Union types: `type1 | type2`
 * [x] Intersection types: `type1 & type2`
 * [x] `keyof`, `unique`, `readonly` operators
-* [ ] Type indexing: `T["key"]`
+* [x] Type indexing: `T["key"]`
+* [x] Namespace dereferencing: `space.T`
 * [ ] Mapped types: `{[Key in keyof Type]: ...}`
 * [x] `typeof` operator
 * [ ] Template types, e.g. `ReturnType<T>`, `Partial<T>`, `Required<T>`, `Readonly<T>`, `Record<K,T>`, `Pick<T,K>`, `Omit<T,K>`, `Iterable<T>`, ...
