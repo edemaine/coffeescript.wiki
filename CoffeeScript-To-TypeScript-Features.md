@@ -46,7 +46,7 @@ This is a running list of supported and not-yet-supported features on my [`types
   * [x] Optional parameters: `(arg? ~ ArgType) ~ ReturnType -> ...`
 * [x] Generic functions: `f = <T>(a ~ T[]) ~ T -> a[0]`
 * [ ] Function overloads?
-* [ ] Generic classes: `class Box<T>`
+* [x] Generic classes: `class Box<T>`
 * [ ] `class ... implements ...`
 * [ ] Type guards: `(obj) ~ obj is Response ->` (conflict with CoffeeScript `is`?)
 * [ ] Type assertions: `(obj) ~ asserts obj is Response`
